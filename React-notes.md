@@ -166,14 +166,11 @@ QUESTION 1 OF 3
 
 Select all that are true:
 
-Reducers can make asynchronous calls
-
 Reducers should always return the state
 
-Reducers should always mutate the existing state
 
 Reducers should never use Date.now()
-SUBMIT
+
 Refer to this reducer in the question below.
 
 function reducer(state = {}, action) {
